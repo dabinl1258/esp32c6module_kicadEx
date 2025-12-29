@@ -1,0 +1,5 @@
+#Untrack Files
+esp32c6_module.bak
+fp-info-cache
+simple_esp32c6-backups/*
+simple_esp32c6.kicad_sch-bak
